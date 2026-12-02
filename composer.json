@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/ezpostgresqlcluster",
     "description": "eZ PostgreSQL is a database driver extension for eZ Publish Legacy, providing more functionality and better results than the default database driver MySQL in eZ Publish.",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "license": "GPL-2.0-or-later",
     "authors": [
         {
@@ -11,10 +11,11 @@
     ],
     "minimum-stability": "dev",
     "require": {
-        "se7enxweb/ezpublish-legacy-installer": "*",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6",
         "se7enxweb/exponential": ">=6.0.0 || dev-main"
     },
     "extra": {
+        "exponential-extension-name": "ezpostgresqlcluster",
         "ezpublish-legacy-extension-name": "ezpostgresqlcluster"
     }
 }
