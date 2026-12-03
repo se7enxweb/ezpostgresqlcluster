@@ -15,6 +15,7 @@
         "se7enxweb/exponential": ">=6.0.0 || dev-main"
     },
     "extra": {
+        "exponential": { "status": "deprecated", "replaced-by": "kernel" },
         "exponential-extension-name": "ezpostgresqlcluster",
         "ezpublish-legacy-extension-name": "ezpostgresqlcluster"
     }

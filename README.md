@@ -10,3 +10,4 @@ This extension is distributed as GNU General Public License v2. A copy of the GP
 
 See: `ezpostgresqlcluster/INSTALL.md`  (the file named INSTALL in the same directory you found this file)
 
+**Official status:** Officially Deprecated for Exponential 6 (replaced by kernel).
